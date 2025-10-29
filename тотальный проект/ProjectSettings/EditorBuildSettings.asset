@@ -1,0 +1,11 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 3fbbc999aaa3a8a4aa9be343808dc014, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: c89f551201c941548b549956ce2e7bf5, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 9dabd439b315616429487975af5e8d7a, type: 2}
